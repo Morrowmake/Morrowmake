@@ -4,6 +4,7 @@ Building open tools, quantization formats, and ready-to-run local inference stac
 
 - **FITQ Quantizer & Format:** [Morrowmake/fitq](https://github.com/Morrowmake/fitq) — open trellis quantization format, GPU quantizer, `fitq self-calib`, and `fitq eval`
 - **Model Checkpoints:** [huggingface.co/Morrowmake](https://huggingface.co/Morrowmake)
+- **Updates:** [@Morrowmake on X](https://x.com/Morrowmake)
 - **Support this work:** [ko-fi.com/morrowmake](https://ko-fi.com/morrowmake)
 
 #### Serving Recipes
